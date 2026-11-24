@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caeled.github.io/mis-classmate-portal/sitemap.xml
